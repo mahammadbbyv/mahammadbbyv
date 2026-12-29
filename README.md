@@ -1,40 +1,29 @@
-[![GitHub Link](https://img.shields.io/badge/GitHub-MahammadBbyv-black)](https://github.com/mahammadbbyv/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mahammad--bbyv-blue)](https://www.linkedin.com/in/mahammad-bbyv/)
-[![Mail](https://img.shields.io/badge/Email-mahammad@babayev.us-white)](mailto:mahammad@babayev.us)
+# Hey, I'm Mahammad Babayev
 
-# 👋 Hey, I'm Mahammad Babayev  
-### Full Stack Developer — Web, APIs, Desktop
+**Full-stack developer | Software Engineering student | Berlin, Germany**
 
-I'm a developer from Azerbaijan, moving to Berlin and focused on building fast, scalable, production-ready applications across web and desktop. I work across the entire stack: ASP.NET, React/Next.js, Electron, and modern API-driven architectures.
+I build web, mobile and desktop applications, with a focus on backend architecture, APIs and data-driven systems. I'm especially interested in healthcare technology, distributed systems and developer tools.
 
----
+[Portfolio](https://babayev.us/) · [LinkedIn](https://www.linkedin.com/in/mahammad-bbyv/) · [Email](mailto:mahammad@babayev.us)
 
-## ⚡ What I Build
-- High-performance web apps using **ASP.NET**, **React**, **Next.js**, **Node.js**
-- Robust backend systems, clean API design, and optimized databases  
-- Cross-platform desktop software using **Electron** and **WPF**
-- Real-world, map-based, search-driven applications (like **PIYA**, my healthcare platform)
+## Selected projects
 
----
+| Project | Focus | Stack |
+| --- | --- | --- |
+| [PIYA](https://github.com/PIYA-Tech) | Healthcare coordination and interoperability | ASP.NET Core, PostgreSQL, mobile and web |
+| [URL Shortener](https://github.com/mahammadbbyv/URL-Shortener) | Link management, click analytics, QR codes and caching | .NET, React, Redis |
+| [Multi-Tenant SaaS API](https://github.com/mahammadbbyv/Multi-Tenant-SaaS-API) | Tenant isolation, user and project management | ASP.NET Core, Entity Framework Core |
+| [EDTE Process Trace Service](https://github.com/mahammadbbyv/edte-process-service) | Course team project for event ingestion, graph-based process traces and anomaly analysis | Python, FastAPI, Neo4j, Docker |
 
-## 🧠 Tech Stack
+## Technical skills
 
-### 🔹 Backend
-**ASP.NET**, **C#**, **.NET Core**, **Node.js**, **Express.js**, **Python**, **FastAPI**
+- **Backend:** C#, ASP.NET Core, Node.js, Python, FastAPI, REST APIs
+- **Frontend and mobile:** TypeScript, JavaScript, React, Next.js, React Native, Tailwind CSS
+- **Desktop:** Electron, WPF
+- **Data:** PostgreSQL, SQL Server, MySQL, MongoDB, Redis
+- **Infrastructure:** Git, Docker, CI/CD, Azure, Cloudflare Workers
 
-### 🔹 Frontend
-**React**, **Next.js**, **TypeScript**, **JavaScript**, **TailwindCSS**, **HTML5**, **CSS3**
+## Current interests
 
-### 🔹 Databases
-**MSSQL**, **MySQL**, **PostgreSQL**, **MongoDB**, **Redis**
+Reliable APIs, event-driven architecture, offline-first applications and healthcare interoperability.
 
-### 🔹 Desktop
-**WPF**, **Electron**
-
-### 🔹 Other Tools
-**Git**, **REST APIs**, **Docker**, **CI/CD**, **Azure**
-
----
-
-Check out my website → **https://babayev.us/**  
-Or reach out on LinkedIn → **https://linkedin.com/in/mahammad-bbyv/**
